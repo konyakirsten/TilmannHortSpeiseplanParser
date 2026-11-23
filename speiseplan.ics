@@ -6,54 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Tilemann-Hort Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:speiseplan-2026-11-09@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:Nudeln / Brokkoli-Käsesoße / Obst
-DESCRIPTION:Nudeln\nBrokkoli-Käsesoße\nObst\nEnthält: a (Glutenhaltige
- s Getreide)\, g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-11-10@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Blumenkohl-Käse Stern / Kartoffelpüree / Hellesoße / Obst
-DESCRIPTION:Blumenkohl-Käse Stern\nKartoffelpüree\nHellesoße\nObst\nEn
- thält: a (Glutenhaltiges Getreide)\, c (Eier)\, g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-11-11@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Chickencurry / Basmati Reis / Schoko Pudding
-DESCRIPTION:Chickencurry\nBasmati Reis\nSchoko Pudding\nEnthält: g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-11-12@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:Backfisch / Dill-Sahnesoße / Kartoffel Plätzchen / Salat
-DESCRIPTION:Backfisch\nDill-Sahnesoße\nKartoffel Plätzchen\nSalat\nEnt
- hält: a (Glutenhaltiges Getreide)\, c (Eier)\, d (Fisch)\, g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-11-13@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Kartoffelsuppe / mit Würstchen / Eis
-DESCRIPTION:Kartoffelsuppe\nmit Würstchen\nEis\nEnthält: g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
-END:VEVENT
-BEGIN:VEVENT
 UID:speiseplan-2026-11-16@tilemann-hort-speiseplan.local
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
@@ -61,7 +13,7 @@ SUMMARY:Nudeln / Pestosoße / Obst
 DESCRIPTION:Nudeln\nPestosoße\nObst\nEnthält: a (Glutenhaltiges Getrei
  de)\, g (Milch)\, h (Schalenfrüchte)
 CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
+DTSTAMP:20261123T161442Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-11-17@tilemann-hort-speiseplan.local
@@ -71,7 +23,7 @@ SUMMARY:Gemüse Lasagne / Obst
 DESCRIPTION:Gemüse Lasagne\nObst\nEnthält: a (Glutenhaltiges Getreide)
  \, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
+DTSTAMP:20261123T161442Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-11-18@tilemann-hort-speiseplan.local
@@ -82,7 +34,7 @@ SUMMARY:Geflügel Frikadelle / Kartoffelpüree / Erbsen / Butter Petersi
 DESCRIPTION:Geflügel Frikadelle\nKartoffelpüree\nErbsen\nButter Peters
  iliensoße\nObst\nEnthält: c (Eier)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
+DTSTAMP:20261123T161442Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-11-19@tilemann-hort-speiseplan.local
@@ -92,7 +44,7 @@ SUMMARY:Bratfisch / Bratkartoffeln / Salat
 DESCRIPTION:Bratfisch\nBratkartoffeln\nSalat\nEnthält: a (Glutenhaltig
  es Getreide)\, d (Fisch)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
+DTSTAMP:20261123T161442Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-11-20@tilemann-hort-speiseplan.local
@@ -102,6 +54,109 @@ SUMMARY:Gemüsecremesuppe / Brötchen / Eis
 DESCRIPTION:Gemüsecremesuppe\nBrötchen\nEis\nEnthält: a (Glutenhaltige
  s Getreide)\, g (Milch)\, i (Sellerie)
 CATEGORIES:Speiseplan
-DTSTAMP:20261116T135054Z
+DTSTAMP:20261123T161442Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-11-23@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Gnocchi / Tomaten-Sahnesoße / Obst
+DESCRIPTION:Gnocchi\nTomaten-Sahnesoße\nObst\nEnthält: a (Glutenhaltig
+ es Getreide)\, g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161442Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-11-24@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Nudeln / Hacksoße / Salat
+DESCRIPTION:Nudeln\nHacksoße\nSalat\nEnthält: a (Glutenhaltiges Getrei
+ de)\, g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161442Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-11-25@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Valess Schnitzel / dazu Bratensoße / Spätzle / Mais / Obst
+DESCRIPTION:Valess Schnitzel\ndazu Bratensoße\nSpätzle\nMais\nObst\nEn
+ thält: a (Glutenhaltiges Getreide)\, c (Eier)\, f (Sojabohnen)\, g (M
+ ilch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161442Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-11-26@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Fisch in Paprika-Rahmsoße / Reis / Obst
+DESCRIPTION:Fisch in Paprika-Rahmsoße\nReis\nObst\nEnthält: d (Fisch)\
+ , g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161442Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-11-27@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Kürbiscremesuppe / Brötchen / Eis
+DESCRIPTION:Kürbiscremesuppe\nBrötchen\nEis\nEnthält: a (Glutenhaltige
+ s Getreide)\, g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161442Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-07@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Nudeln / Gemüse Bolognese / Obst
+DESCRIPTION:Nudeln\nGemüse Bolognese\nObst\nEnthält: a (Glutenhaltiges
+  Getreide)\, g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161445Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-08@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Kräuter Rösti / Kräuterquark / Salat/ American Dressing
+DESCRIPTION:Kräuter Rösti\nKräuterquark\nSalat/ American Dressing\nEnt
+ hält: g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161445Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-09@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Geflügel Bratwurst / Veg. Bratwurst / Kartoffeln / Erbsen und 
+ Möhren / Obst und Gemüsesticks
+DESCRIPTION:Geflügel Bratwurst\nVeg. Bratwurst\nKartoffeln\nErbsen und
+  Möhren\nObst und Gemüsesticks\nEnthält: c (Eier)\, f (Sojabohnen)\, 
+ g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161445Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-10@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Backfisch / Kroketten / Salat
+DESCRIPTION:Backfisch\nKroketten\nSalat\nEnthält: a (Glutenhaltiges Ge
+ treide)\, c (Eier)\, d (Fisch)\, g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161445Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-11@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Hackfleischtopf mit / rote Bohnen und Mais / Brötchen / Eis
+DESCRIPTION:Hackfleischtopf mit\nrote Bohnen und Mais\nBrötchen\nEis\n
+ Enthält: a (Glutenhaltiges Getreide)\, g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261123T161445Z
 END:VEVENT
 END:VCALENDAR
