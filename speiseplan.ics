@@ -6,57 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Tilemann-Hort Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:speiseplan-2026-11-23@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Gnocchi / Tomaten-Sahnesoße / Obst
-DESCRIPTION:Gnocchi\nTomaten-Sahnesoße\nObst\nEnthält: a (Glutenhaltig
- es Getreide)\, g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261130T171208Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-11-24@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Nudeln / Hacksoße / Salat
-DESCRIPTION:Nudeln\nHacksoße\nSalat\nEnthält: a (Glutenhaltiges Getrei
- de)\, g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261130T171208Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-11-25@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Valess Schnitzel / dazu Bratensoße / Spätzle / Mais / Obst
-DESCRIPTION:Valess Schnitzel\ndazu Bratensoße\nSpätzle\nMais\nObst\nEn
- thält: a (Glutenhaltiges Getreide)\, c (Eier)\, f (Sojabohnen)\, g (M
- ilch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261130T171208Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-11-26@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Fisch in Paprika-Rahmsoße / Reis / Obst
-DESCRIPTION:Fisch in Paprika-Rahmsoße\nReis\nObst\nEnthält: d (Fisch)\
- , g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261130T171208Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-11-27@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Kürbiscremesuppe / Brötchen / Eis
-DESCRIPTION:Kürbiscremesuppe\nBrötchen\nEis\nEnthält: a (Glutenhaltige
- s Getreide)\, g (Milch)
-CATEGORIES:Speiseplan
-DTSTAMP:20261130T171208Z
-END:VEVENT
-BEGIN:VEVENT
 UID:speiseplan-2026-11-30@tilemann-hort-speiseplan.local
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
@@ -64,7 +13,7 @@ SUMMARY:Schupfnudelpfanne- / Obst
 DESCRIPTION:Schupfnudelpfanne-\nObst\nEnthält: a (Glutenhaltiges Getre
  ide)\, c (Eier)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171209Z
+DTSTAMP:20261207T172026Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-01@tilemann-hort-speiseplan.local
@@ -74,7 +23,7 @@ SUMMARY:Gemüse-Bratlinge / Kartoffelpüree / Salat
 DESCRIPTION:Gemüse-Bratlinge\nKartoffelpüree\nSalat\nEnthält: a (Glute
  nhaltiges Getreide)\, c (Eier)\, f (Sojabohnen)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171209Z
+DTSTAMP:20261207T172026Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-02@tilemann-hort-speiseplan.local
@@ -85,7 +34,7 @@ SUMMARY:Bratwurst / Blumenkohlgemüse / Soße Hollandaise / Kartoffeln /
 DESCRIPTION:Bratwurst\nBlumenkohlgemüse\nSoße Hollandaise\nKartoffeln\
  nObst\nEnthält: c (Eier)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171209Z
+DTSTAMP:20261207T172026Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-03@tilemann-hort-speiseplan.local
@@ -95,7 +44,7 @@ SUMMARY:Schlemmerfilet a la Bordelaise / Reis / Obst
 DESCRIPTION:Schlemmerfilet a la Bordelaise\nReis\nObst\nEnthält: a (Gl
  utenhaltiges Getreide)\, c (Eier)\, d (Fisch)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171209Z
+DTSTAMP:20261207T172026Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-04@tilemann-hort-speiseplan.local
@@ -105,7 +54,7 @@ SUMMARY:Hühnersuppentopf / mit Nudeln / Eis
 DESCRIPTION:Hühnersuppentopf\nmit Nudeln\nEis\nEnthält: a (Glutenhalti
  ges Getreide)\, g (Milch)\, i (Sellerie)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171209Z
+DTSTAMP:20261207T172026Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-07@tilemann-hort-speiseplan.local
@@ -115,7 +64,7 @@ SUMMARY:Nudeln / Gemüse Bolognese / Obst
 DESCRIPTION:Nudeln\nGemüse Bolognese\nObst\nEnthält: a (Glutenhaltiges
   Getreide)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171210Z
+DTSTAMP:20261207T172027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-08@tilemann-hort-speiseplan.local
@@ -125,7 +74,7 @@ SUMMARY:Gemüsefrikadelle / Hellesoße / Kartoffeln / Obst
 DESCRIPTION:Gemüsefrikadelle\nHellesoße\nKartoffeln\nObst\nEnthält: a 
  (Glutenhaltiges Getreide)\, c (Eier)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171210Z
+DTSTAMP:20261207T172027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-09@tilemann-hort-speiseplan.local
@@ -135,7 +84,7 @@ SUMMARY:Hühnerfrikassee / Reis / Rote Bete
 DESCRIPTION:Hühnerfrikassee\nReis\nRote Bete\nEnthält: c (Eier)\, g (M
  ilch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171210Z
+DTSTAMP:20261207T172027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-10@tilemann-hort-speiseplan.local
@@ -145,7 +94,7 @@ SUMMARY:Fischfrikadelle / Kartoffelpüree / Salat
 DESCRIPTION:Fischfrikadelle\nKartoffelpüree\nSalat\nEnthält: a (Gluten
  haltiges Getreide)\, c (Eier)\, d (Fisch)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171210Z
+DTSTAMP:20261207T172027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-11@tilemann-hort-speiseplan.local
@@ -155,7 +104,7 @@ SUMMARY:Brokkolicremesuppe / Brötchen / Eis
 DESCRIPTION:Brokkolicremesuppe\nBrötchen\nEis\nEnthält: a (Glutenhalti
  ges Getreide)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171210Z
+DTSTAMP:20261207T172027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-14@tilemann-hort-speiseplan.local
@@ -164,7 +113,7 @@ DTEND;VALUE=DATE:20261215
 SUMMARY:Vorsuppe / Kartoffelpuffer / Apfelmus
 DESCRIPTION:Vorsuppe\nKartoffelpuffer\nApfelmus\nEnthält: g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171211Z
+DTSTAMP:20261207T172028Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-15@tilemann-hort-speiseplan.local
@@ -174,7 +123,7 @@ SUMMARY:Hähnchenbrustfilet-natur / Rotkohl / Kroketten / Joghurt
 DESCRIPTION:Hähnchenbrustfilet-natur\nRotkohl\nKroketten\nJoghurt\nEnt
  hält: a (Glutenhaltiges Getreide)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171211Z
+DTSTAMP:20261207T172028Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-16@tilemann-hort-speiseplan.local
@@ -184,7 +133,7 @@ SUMMARY:Ravioli mit Fleischfüllung / Tomaten-Sahnesoße / Obst
 DESCRIPTION:Ravioli mit Fleischfüllung\nTomaten-Sahnesoße\nObst\nEnthä
  lt: a (Glutenhaltiges Getreide)\, c (Eier)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171211Z
+DTSTAMP:20261207T172028Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-17@tilemann-hort-speiseplan.local
@@ -194,7 +143,7 @@ SUMMARY:Lachswürfel-Auflauf / Nudeln / Salat
 DESCRIPTION:Lachswürfel-Auflauf\nNudeln\nSalat\nEnthält: a (Glutenhalt
  iges Getreide)\, d (Fisch)\, g (Milch)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171211Z
+DTSTAMP:20261207T172028Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2026-12-18@tilemann-hort-speiseplan.local
@@ -204,6 +153,56 @@ SUMMARY:Tomatensuppe mit / Fleischklöschen / Eis
 DESCRIPTION:Tomatensuppe mit\nFleischklöschen\nEis\nEnthält: g (Milch)
  \, i (Sellerie)
 CATEGORIES:Speiseplan
-DTSTAMP:20261130T171211Z
+DTSTAMP:20261207T172028Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-21@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Nudeln / Spinat-Käsesoße / Obst
+DESCRIPTION:Nudeln\nSpinat-Käsesoße\nObst\nEnthält: g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261207T172029Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-22@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Gemüsefrikadelle / Kartoffelpüree / Obst und Gemüsesticks
+DESCRIPTION:Gemüsefrikadelle\nKartoffelpüree\nObst und Gemüsesticks\nE
+ nthält: a (Glutenhaltiges Getreide)\, c (Eier)\, g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261207T172029Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-23@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Hähnchenschnitzel / dazu Bratensoße / Möhrengemüse / Reis / Ob
+ st
+DESCRIPTION:Hähnchenschnitzel\ndazu Bratensoße\nMöhrengemüse\nReis\nOb
+ st\nEnthält: g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261207T172029Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-24@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Schlemmerfilet a la / Bordelaise / Reis / Salat
+DESCRIPTION:Schlemmerfilet a la\nBordelaise\nReis\nSalat\nEnthält: a (
+ Glutenhaltiges Getreide)\, c (Eier)\, d (Fisch)\, g (Milch)
+CATEGORIES:Speiseplan
+DTSTAMP:20261207T172029Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2026-12-25@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Kartoffelsuppe / mit Würstchen / Eis
+DESCRIPTION:Kartoffelsuppe\nmit Würstchen\nEis\nEnthält: g (Milch)\, i
+  (Sellerie)
+CATEGORIES:Speiseplan
+DTSTAMP:20261207T172029Z
 END:VEVENT
 END:VCALENDAR
