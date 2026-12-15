@@ -17,7 +17,7 @@ import requests
 
 from speiseplan_parser import DayMenu, parse_allergen_legend, parse_pdf_bytes
 
-URL_TEMPLATE = "https://stiftung-eilbeker-gemeindehaus.de/_data/{year}-{week:02d}_Kw_Speiseplan.pdf"
+URL_TEMPLATE = "https://stiftung-eilbeker-gemeindehaus.de/_data/{year}-{week:02d}_KW_Speiseplan_GBS.pdf"
 OUTPUT_FILE = os.environ.get("OUTPUT_FILE", "speiseplan.ics")
 
 # Wie viele Wochen vor/nach der aktuellen Woche geprüft werden.
