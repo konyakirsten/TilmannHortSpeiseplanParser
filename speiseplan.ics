@@ -6,57 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Tilemann-Hort Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:speiseplan-2026-12-14@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Fusilli und Tortellini mit / Tomaten-Sahnesoße / Salat Buffet 
- / Obst
-DESCRIPTION:Fusilli und Tortellini mit\nTomaten-Sahnesoße\nSalat Buffe
- t\nObst\nEnthält: A
-CATEGORIES:Speiseplan
-DTSTAMP:20261221T132027Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-12-15@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Dreierlei Pizza / Salat Buffet / Obst / enthlt: A\, G
-DESCRIPTION:Dreierlei Pizza\nSalat Buffet\nObst\nenthlt: A\, G
-CATEGORIES:Speiseplan
-DTSTAMP:20261221T132027Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-12-16@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Hähnchenbrust mit / Apfel-Rotkohl / Kartoffelklöße und Kartoff
- eln / Salat Buffet / Schoko Donut
-DESCRIPTION:Hähnchenbrust mit\nApfel-Rotkohl\nKartoffelklöße und Karto
- ffeln\nSalat Buffet\nSchoko Donut\nEnthält: C
-CATEGORIES:Speiseplan
-DTSTAMP:20261221T132027Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-12-17@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Fischfilet in Knoblauch\, / Paprika Tomatensoße / Reis / Salat
-  Buffet / Obst
-DESCRIPTION:Fischfilet in Knoblauch\,\nPaprika Tomatensoße\nReis\nSala
- t Buffet\nObst\nEnthält: A\, B
-CATEGORIES:Speiseplan
-DTSTAMP:20261221T132027Z
-END:VEVENT
-BEGIN:VEVENT
-UID:speiseplan-2026-12-18@tilemann-hort-speiseplan.local
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Gemüsesuppe mit / Brötchen / Salat Buffet / Eis
-DESCRIPTION:Gemüsesuppe mit\nBrötchen\nSalat Buffet\nEis\nEnthält: G
-CATEGORIES:Speiseplan
-DTSTAMP:20261221T132027Z
-END:VEVENT
-BEGIN:VEVENT
 UID:speiseplan-2027-01-04@tilemann-hort-speiseplan.local
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
@@ -65,7 +14,7 @@ SUMMARY:Zweierlei Nudeln mit / Tomatensoße und / Grünes Pesto / Salat
 DESCRIPTION:Zweierlei Nudeln mit\nTomatensoße und\nGrünes Pesto\nSalat
   Buffet\nObst\nEnthält: A
 CATEGORIES:Speiseplan
-DTSTAMP:20261221T132028Z
+DTSTAMP:20261228T143951Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2027-01-05@tilemann-hort-speiseplan.local
@@ -76,7 +25,7 @@ SUMMARY:Blumenkohl-Käse medaillon / mit Petrsiliesoße und / Kartoffelp
 DESCRIPTION:Blumenkohl-Käse medaillon\nmit Petrsiliesoße und\nKartoffe
  lpüree\nSalat Buffet\nObst\nenthlt: A\, C\, G
 CATEGORIES:Speiseplan
-DTSTAMP:20261221T132028Z
+DTSTAMP:20261228T143951Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2027-01-06@tilemann-hort-speiseplan.local
@@ -86,7 +35,7 @@ SUMMARY:Bifteki mit Tomatenreis / und Tzaziki / Salat Buffet / Joghurt
 DESCRIPTION:Bifteki mit Tomatenreis\nund Tzaziki\nSalat Buffet\nJoghur
  t\nEnthält: A
 CATEGORIES:Speiseplan
-DTSTAMP:20261221T132028Z
+DTSTAMP:20261228T143951Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2027-01-07@tilemann-hort-speiseplan.local
@@ -97,7 +46,7 @@ SUMMARY:Schlemmerfilet a la Bordelaise / mit Butterkartoffeln / Salat
 DESCRIPTION:Schlemmerfilet a la Bordelaise\nmit Butterkartoffeln\nSala
  t Buffet\nObst\nEnthält: D
 CATEGORIES:Speiseplan
-DTSTAMP:20261221T132028Z
+DTSTAMP:20261228T143951Z
 END:VEVENT
 BEGIN:VEVENT
 UID:speiseplan-2027-01-08@tilemann-hort-speiseplan.local
@@ -106,6 +55,58 @@ DTEND;VALUE=DATE:20270109
 SUMMARY:Steckrübensuppe mit / Brötchen / Salat Buffet / Eis
 DESCRIPTION:Steckrübensuppe mit\nBrötchen\nSalat Buffet\nEis\nEnthält: A
 CATEGORIES:Speiseplan
-DTSTAMP:20261221T132028Z
+DTSTAMP:20261228T143951Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2027-01-11@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Zweierlei Nudeln mit / Vegetarische Bolognese / Salat Buffet / Obst
+DESCRIPTION:Zweierlei Nudeln mit\nVegetarische Bolognese\nSalat Buffet
+ \nObst\nEnthält: A
+CATEGORIES:Speiseplan
+DTSTAMP:20261228T143952Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2027-01-12@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Bratwurst mit Kartoffeln / und Gurkensalat / Salat Buffet / Ob
+ st / enthlt: ---
+DESCRIPTION:Bratwurst mit Kartoffeln\nund Gurkensalat\nSalat Buffet\nO
+ bst\nenthlt: ---
+CATEGORIES:Speiseplan
+DTSTAMP:20261228T143952Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2027-01-13@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Kürbis-Falafell mit / Tomatenreis und Mais / Salat Buffet / Obst
+DESCRIPTION:Kürbis-Falafell mit\nTomatenreis und Mais\nSalat Buffet\nO
+ bst\nEnthält: I
+CATEGORIES:Speiseplan
+DTSTAMP:20261228T143952Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2027-01-14@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Knusperfilet mit / Bratkartoffeln und / Remoulade / Salat Buff
+ et / Obst
+DESCRIPTION:Knusperfilet mit\nBratkartoffeln und\nRemoulade\nSalat Buf
+ fet\nObst\nEnthält: A
+CATEGORIES:Speiseplan
+DTSTAMP:20261228T143952Z
+END:VEVENT
+BEGIN:VEVENT
+UID:speiseplan-2027-01-15@tilemann-hort-speiseplan.local
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tomatensuppe mit Klöse / Brötchen / Salat Buffet / Eis
+DESCRIPTION:Tomatensuppe mit Klöse\nBrötchen\nSalat Buffet\nEis\nEnthä
+ lt: A
+CATEGORIES:Speiseplan
+DTSTAMP:20261228T143952Z
 END:VEVENT
 END:VCALENDAR
